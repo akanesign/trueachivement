@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         TrueAchievement Revealed
-// @version      5.9
+// @version      6.0
 // @description  ARE YOU AN ACHIEVEMENT WHORE?
 // @author       akanesign
 // @match        https://www.trueachievements.com/
@@ -67,6 +67,7 @@
               $(".dyn-lb").remove();
               $(".pw_player_w").remove();
               $("#adhesive_direct-adhesive").remove();
+              $(".snigel_pbjs_container").remove();
           });
       });
   });
